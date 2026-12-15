@@ -42,7 +42,6 @@ Please refer to the `README.md` file within each directory for detailed descript
 
 If you use these scripts in your research, please cite the associated publication:
 
-Zhang, J., Ning, C., Cai, D., et al. *Pedigrees Reveal Male-Centered Kinship and Hierarchy in Bronze Age China*.
 
 ## Contact
 
